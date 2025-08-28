@@ -1,0 +1,222 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+*.iml
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Environment variables
+.env
+.env.*
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Data files
+*.db
+*.sqlite3
+
+# Media files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.ico
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Model files
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.pb
+*.onnx
+*.joblib
+*.pkl
+*.sav
+*.tflite
+*.mlmodel
+*.bin
+*.model
+
+# Logs
+*.log
+
+# Others
+*.swp
+*.swo
+*.bak
+*.tmp
+*.csv
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Atom
+.atom/
+*.atom
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+
+# System files
+ehthumbs.db
+Icon?
+._*
+
+# Trash
+.Trash-*
+
+# VirtualBox
+*.vbox
+*.vbox-prev
+*.vdi
+
+# Docker
+*.dockerfile
+docker-compose*.yml
+
+# Yarn
+.yarn/
+.yarnrc.yml
+
+# npm
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test output
+test-output/
+tests/__pycache__/
+
+# Coverage
+.coverage
+coverage.xml
+*.cover
+
+# Sphinx documentation
+docs/_build/
+
+# Local envs
+.localenv/
+.local/
+.envrc
+
+# Backup files
+*~
+
+# ChromaDB database files
+chroma/
+chroma_db/
+
+# Test data
+testdata/
+
+# Common ML model files
+*.pt        # PyTorch
+*.pth       # PyTorch
+*.h5        # Keras/TensorFlow
+*.ckpt      # TensorFlow/PyTorch
+*.pb        # TensorFlow
+*.onnx      # ONNX
+*.joblib    # Scikit-learn
+*.pkl       # Pickle (often used for models)
+*.sav       # Scikit-learn
+*.tflite    # TensorFlow Lite
+*.mlmodel   # CoreML
+*.bin       # Generic binary model files
+*.model     # Generic model files
+
+# Hugging Face Transformers cache
+huggingface/
+transformers_cache/
+datasets_cache/
+
+# TensorFlow SavedModel directories
+saved_model/
+saved_models/
+
+# Always track .gitignore itself!
+!.gitignore
+model/llama-2-7b-chat.Q4_K_M.gguf 
